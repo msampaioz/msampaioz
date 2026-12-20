@@ -32,3 +32,14 @@ conciliação, relatórios e KPIs — e estudos voltados a dados, BI e Machine L
 ## Idiomas
 
 - Português (nativo) • Inglês (avançado)
+
+## English version
+
+Economics student (UNINTER) with experience in administrative and financial operations — accounts payable/receivable, cash flow, reconciliation, reports and KPIs — now focused on data and BI.
+
+- **Data & BI:** SQL, Power BI, Excel; currently studying Python and Machine Learning
+- **Finance:** financial analysis, accounts payable/receivable, cash flow, KPIs
+- **Systems:** TOTVS Protheus, SAP, Omie, Conta Azul, CRM
+- **Languages:** Portuguese (native) • English (advanced)
+
+**Featured project:** [Financial Analysis with SQL](https://github.com/msampaioz/analise-financeira-sql) — 12 SQL queries over 12 months of simulated accounts payable/receivable data: cash flow, delinquency, collection vs. payment periods and expense breakdown.
