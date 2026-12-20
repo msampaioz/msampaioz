@@ -1,16 +1,34 @@
-## Hi there 👋
+# Matheus Sampaio
 
-<!--
-**msampaioz/msampaioz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ciências Econômicas | Análise de Dados e Finanças**
+Python • SQL • Power BI • Excel
 
-Here are some ideas to get you started:
+Estudante de Ciências Econômicas (UNINTER), com experiência em rotinas
+administrativas e financeiras — contas a pagar e receber, fluxo de caixa,
+conciliação, relatórios e KPIs — e estudos voltados a dados e BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Jataí / Rio Verde, GO
+💼 [LinkedIn](https://www.linkedin.com/in/matheus-sampaio-ss/)
+
+## Ferramentas
+
+- **Dados e BI:** Python, SQL, Power BI, Excel
+- **Finanças:** análise financeira, contas a pagar/receber, conciliação, fluxo de caixa, KPIs
+- **Sistemas:** TOTVS Protheus, SAP, Omie, Conta Azul, CRM
+
+## Cursos
+
+**Concluídos**
+- Fundamentos de Data Science e Inteligência Artificial — Data Science Academy (24h, 2026)
+- SQL – Structured Query Language — FGV (24h, 2026)
+- Analista Financeiro — Desenvolve Cursos (60h, 2026)
+- Gestão Financeira — IFRS Campus Sertão (40h, 2025)
+
+**Em andamento**
+- Microsoft Power BI para Business Intelligence e Ciência de Dados — Data Science Academy (72h)
+- Python — Data Science Academy (72h)
+- Introdução à Ciência de Dados — FGV (60h)
+
+## Idiomas
+
+- Português (nativo) • Inglês (avançado)
