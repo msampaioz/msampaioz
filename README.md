@@ -1,18 +1,18 @@
 # Matheus Sampaio
 
 **Ciências Econômicas | Análise de Dados e Finanças**
-Python • SQL • Power BI • Excel
+Python • SQL • Power BI
 
 Estudante de Ciências Econômicas (UNINTER), com experiência em rotinas
 administrativas e financeiras — contas a pagar e receber, fluxo de caixa,
-conciliação, relatórios e KPIs — e estudos voltados a dados e BI.
+conciliação, relatórios e KPIs — e estudos voltados a dados, BI e Machine Learning.
 
 📍 Jataí / Rio Verde, GO
 💼 [LinkedIn](https://www.linkedin.com/in/matheus-sampaio-ss/)
 
 ## Ferramentas
 
-- **Dados e BI:** Python, SQL, Power BI, Excel
+- **Dados e BI:** Python, SQL, Power BI
 - **Finanças:** análise financeira, contas a pagar/receber, conciliação, fluxo de caixa, KPIs
 - **Sistemas:** TOTVS Protheus, SAP, Omie, Conta Azul, CRM
 
