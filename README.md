@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-cyberpunk.jpg" alt="Matheus Sampaio — Análise de Dados, Finanças e BI" width="100%" />
+<img src="assets/banner-poster.jpg" alt="Matheus Sampaio — Análise de Dados, Finanças e BI" width="100%" />
 
 # Matheus Sampaio
 
