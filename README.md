@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cartao-github-novo.jpg" alt="Matheus Sampaio — Análise de Dados, Finanças e BI" width="100%" />
+<img src="assets/banner-cyberpunk.jpg" alt="Matheus Sampaio — Análise de Dados, Finanças e BI" width="100%" />
 
 # Matheus Sampaio
 
@@ -10,7 +10,9 @@
 
 </div>
 
-## Sobre
+---
+
+## ⌁ Sobre
 
 Estudante de Ciências Econômicas (UNINTER), com experiência em rotinas
 administrativas e financeiras — contas a pagar e receber, fluxo de caixa,
@@ -21,15 +23,15 @@ lançamentos, comecei a estudar como transformar isso em análise. Hoje
 trabalho com SQL, Power BI e Excel, e estou estudando Python, Data Science,
 Business Intelligence e Machine Learning.
 
-## Stack
+## ⌁ Stack
 
 <div align="center">
 
-![SQL](https://img.shields.io/badge/SQL-intermedi%C3%A1rio-7a1220?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=111111)
-![Power BI](https://img.shields.io/badge/Power%20BI-intermedi%C3%A1rio-7a1220?style=for-the-badge&logo=powerbi&logoColor=white&labelColor=111111)
-![Excel](https://img.shields.io/badge/Excel-intermedi%C3%A1rio-7a1220?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=111111)
-![Python](https://img.shields.io/badge/Python-em%20estudo-111111?style=for-the-badge&logo=python&logoColor=white&labelColor=7a1220)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-em%20estudo-111111?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=7a1220)
+![SQL](https://img.shields.io/badge/SQL-intermedi%C3%A1rio-c0c0c0?style=for-the-badge&logo=sqlite&logoColor=111111&labelColor=7a1220)
+![Power BI](https://img.shields.io/badge/Power%20BI-intermedi%C3%A1rio-c0c0c0?style=for-the-badge&logo=powerbi&logoColor=111111&labelColor=7a1220)
+![Excel](https://img.shields.io/badge/Excel-intermedi%C3%A1rio-c0c0c0?style=for-the-badge&logo=microsoftexcel&logoColor=111111&labelColor=7a1220)
+![Python](https://img.shields.io/badge/Python-em%20estudo-111111?style=for-the-badge&logo=python&logoColor=c0c0c0&labelColor=333333)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-em%20estudo-111111?style=for-the-badge&logo=scikitlearn&logoColor=c0c0c0&labelColor=333333)
 
 </div>
 
@@ -38,7 +40,7 @@ Business Intelligence e Machine Learning.
 - **Sistemas:** TOTVS Protheus, SAP, Omie, Conta Azul, CRM
 - **Idiomas:** português (nativo) • inglês (avançado)
 
-## Projeto em destaque
+## ⌁ Projeto em destaque
 
 ### [Análise Financeira com SQL](https://github.com/msampaioz/analise-financeira-sql)
 
@@ -51,7 +53,9 @@ Consultas com JOINs, GROUP BY/HAVING, CTEs, subqueries, CASE WHEN e window
 functions. Python (pandas, matplotlib) foi usado só para gerar a base
 simulada e os gráficos; a análise em si é SQL/SQLite.
 
-## English version
+---
+
+## ⌁ English version
 
 Economics student (UNINTER) with experience in administrative and financial
 operations — accounts payable/receivable, cash flow, reconciliation, reports
