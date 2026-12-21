@@ -51,15 +51,6 @@ Consultas com JOINs, GROUP BY/HAVING, CTEs, subqueries, CASE WHEN e window
 functions. Python (pandas, matplotlib) foi usado só para gerar a base
 simulada e os gráficos; a análise em si é SQL/SQLite.
 
-## Estatísticas
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=msampaioz&show_icons=true&theme=dark&bg_color=0d0d0d&title_color=c41e3a&icon_color=c41e3a&text_color=d9d9d9&border_color=7a1220&hide_border=false" alt="Estatísticas do GitHub de msampaioz" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msampaioz&layout=compact&theme=dark&bg_color=0d0d0d&title_color=c41e3a&text_color=d9d9d9&border_color=7a1220" alt="Linguagens mais usadas" height="165" />
-
-</div>
-
 ## English version
 
 Economics student (UNINTER) with experience in administrative and financial
@@ -72,5 +63,3 @@ and KPIs — now focused on data and BI.
 - **Languages:** Portuguese (native) • English (advanced)
 
 **Featured project:** [Financial Analysis with SQL](https://github.com/msampaioz/analise-financeira-sql) — 12 SQL queries over 12 months of simulated accounts payable/receivable data: cash flow, delinquency, collection vs. payment periods and expense breakdown.
-
----
