@@ -4,7 +4,7 @@
 
 # Matheus Sampaio
 
-**Ciências Econômicas | Análise de Dados e Finanças | Python • SQL • Power BI • Machine Learning**
+**Ciências Econômicas | Análise de Dados e Finanças | Python • SQL • Power BI • Excel • Machine Learning**
 
 📍 Jataí / Rio Verde, GO · 💼 [LinkedIn](https://www.linkedin.com/in/matheus-sampaio-ss/) · 🐙 [GitHub](https://github.com/msampaioz)
 
