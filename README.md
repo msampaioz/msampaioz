@@ -4,7 +4,7 @@
 
 # Matheus Sampaio
 
-<img src="assets/typing-glitch.svg" alt="Análise de dados e finanças" width="440" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=36BCF7&center=true&vCenter=true&width=440&height=30&lines=An%C3%A1lise+de+dados+e+finan%C3%A7as;SQL%2C+Power+BI+e+Excel;Business+Intelligence" alt="Análise de dados e finanças" />
 
 
 
