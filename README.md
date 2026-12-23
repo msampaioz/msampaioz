@@ -4,6 +4,10 @@
 
 # Matheus Sampaio
 
+<img src="assets/typing-glitch.svg" alt="Análise de dados e finanças" width="440" />
+
+
+
 **Ciências Econômicas | Análise de Dados e Finanças | Python • SQL • Power BI • Excel • Machine Learning**
 
 📍 Jataí / Rio Verde, GO · 💼 [LinkedIn](https://www.linkedin.com/in/matheus-sampaio-ss/) · 🐙 [GitHub](https://github.com/msampaioz)
@@ -44,7 +48,7 @@ Business Intelligence e Machine Learning.
 
 ### [Análise Financeira com SQL](https://github.com/msampaioz/analise-financeira-sql)
 
-Análise financeira construída só com SQL: **12 consultas** sobre **12 meses**
+Análise financeira construída só com SQL: **17 consultas** sobre **12 meses**
 de dados simulados de contas a pagar e receber de uma empresa fictícia —
 fluxo de caixa mensal e saldo acumulado, inadimplência, prazos médios de
 recebimento e pagamento, despesas por categoria e receita por segmento.
@@ -66,4 +70,4 @@ and KPIs — now focused on data and BI.
 - **Systems:** TOTVS Protheus, SAP, Omie, Conta Azul, CRM
 - **Languages:** Portuguese (native) • English (advanced)
 
-**Featured project:** [Financial Analysis with SQL](https://github.com/msampaioz/analise-financeira-sql) — 12 SQL queries over 12 months of simulated accounts payable/receivable data: cash flow, delinquency, collection vs. payment periods and expense breakdown.
+**Featured project:** [Financial Analysis with SQL](https://github.com/msampaioz/analise-financeira-sql) — 17 SQL queries over 12 months of simulated accounts payable/receivable data: cash flow, delinquency, collection vs. payment periods and expense breakdown.
