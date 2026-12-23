@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-sampaio-ss/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sampaiomatheus0311@gmail.com)
 [![Projeto SQL](https://img.shields.io/badge/Projeto_SQL-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msampaioz/analise-financeira-sql)
-![Jataí/GO](https://img.shields.io/badge/Jata%C3%AD%2FGO-555555?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Jataí / Rio Verde, GO](https://img.shields.io/badge/Jata%C3%AD_%2F_Rio_Verde%2C_GO-555555?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -40,7 +40,7 @@ Venho da rotina administrativa e financeira — contas a pagar e receber, fluxo 
 
 - **E-mail:** [sampaiomatheus0311@gmail.com](mailto:sampaiomatheus0311@gmail.com)
 - **LinkedIn:** [linkedin.com/in/matheus-sampaio-ss](https://www.linkedin.com/in/matheus-sampaio-ss/)
-- **Localização:** Jataí/GO
+- **Localização:** Jataí / Rio Verde, GO
 
 ---
 
