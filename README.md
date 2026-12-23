@@ -38,7 +38,7 @@ Sou estudante de Ciências Econômicas e uso dados para analisar finanças e apo
 ## ⌁ Contato
 
 - **E-mail:** [sampaiomatheus0311@gmail.com](mailto:sampaiomatheus0311@gmail.com)
-- **LinkedIn:** [linkedin.com/in/matheus-sampaio-ss](https://www.linkedin.com/in/matheus-sampaio-ss/)
+- **LinkedIn:** [linkedin.com/in/matheus-sampaio-ss](https://www.linkedin.com/in/matheus-sampaio-ss "Perfil do Matheus no LinkedIn")
 - **Localização:** Jataí / Rio Verde, GO
 
 ---
