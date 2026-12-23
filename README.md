@@ -10,8 +10,6 @@
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sampaiomatheus0311@gmail.com)
 [![Projeto SQL](https://img.shields.io/badge/Projeto_SQL-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msampaioz/analise-financeira-sql)
 ![Jataí / Rio Verde, GO](https://img.shields.io/badge/Jata%C3%AD_%2F_Rio_Verde%2C_GO-555555?style=for-the-badge&logo=googlemaps&logoColor=white)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/m_sampaioz/)
-
 </div>
 
 ---
@@ -41,7 +39,6 @@ Sou estudante de Ciências Econômicas e uso dados para analisar finanças e apo
 
 - **E-mail:** [sampaiomatheus0311@gmail.com](mailto:sampaiomatheus0311@gmail.com)
 - **LinkedIn:** [linkedin.com/in/matheus-sampaio-ss](https://www.linkedin.com/in/matheus-sampaio-ss/)
-- **Instagram:** [@m_sampaioz](https://www.instagram.com/m_sampaioz/)
 - **Localização:** Jataí / Rio Verde, GO
 
 ---
