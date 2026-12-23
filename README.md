@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-pixel.gif" alt="Matheus Sampaio — Análise de Dados, Finanças e BI" width="100%" />
+<img src="assets/banner-pixel-animado.gif" alt="Matheus Sampaio — Análise de Dados, Finanças e BI" width="100%" />
 
 # Matheus Sampaio
 
