@@ -15,7 +15,7 @@
 
 ---
 
-Venho da rotina administrativa e financeira — contas a pagar e receber, fluxo de caixa e fechamento — e junto **SQL, Power BI e Excel** para transformar essa rotina em relatório e indicador que ajuda a decidir. Sou estudante de **Ciências Econômicas na UNINTER** e estou em estudo de **Python e Machine Learning**, sem fingir domínio: o que eu publico aqui é o que eu já consigo construir e explicar.
+Venho da rotina administrativa e financeira — contas a pagar e receber, fluxo de caixa e fechamento — e junto **SQL, Power BI e Excel** para transformar essa rotina em relatório e indicador que ajuda a decidir. Sou estudante de **Ciências Econômicas na UNINTER** e também uso **Python** nas análises. O que eu publico aqui é o que eu já consigo construir e explicar.
 
 ## ⌁ Projetos
 
@@ -32,7 +32,7 @@ Venho da rotina administrativa e financeira — contas a pagar e receber, fluxo 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Python (em estudo)](https://img.shields.io/badge/Python_(em_estudo)-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 </div>
 
@@ -46,4 +46,4 @@ Venho da rotina administrativa e financeira — contas a pagar e receber, fluxo 
 
 ## ⌁ English version
 
-Economics student at UNINTER (Brazil), coming from administrative and financial routines. I use **SQL, Power BI and Excel** to turn that routine into reports and indicators that support decisions. My featured project, [analise-financeira-sql](https://github.com/msampaioz/analise-financeira-sql), is a financial analysis with 17 SQL queries covering cash flow, a simplified income statement, receivables aging, payment/receipt terms, margin, customer concentration and cash projection. Python and Machine Learning are in study.
+Economics student at UNINTER (Brazil), coming from administrative and financial routines. I use **SQL, Power BI and Excel** to turn that routine into reports and indicators that support decisions. My featured project, [analise-financeira-sql](https://github.com/msampaioz/analise-financeira-sql), is a financial analysis with 17 SQL queries covering cash flow, a simplified income statement, receivables aging, payment/receipt terms, margin, customer concentration and cash projection. I also use Python in my analyses.
